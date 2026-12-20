@@ -132,7 +132,6 @@ void target() {
     } else if (required <= tolerance) {
         std::cout << "Minimum required GPA: 0.00. The target is already secured for these credits.\n";
     } else {
-        // Round the minimum upward so a displayed target never understates the goal.
         Number minimum = std::ceil((required - tolerance) * 100) / 100;
         std::cout << "Minimum required GPA: " << fixed2(minimum) << " / 4.00\n";
     }
@@ -152,7 +151,7 @@ void exportSummary(const std::vector<Course>& courses) {
     file.close();
     std::cout << (file ? "Saved gpa-summary.txt.\n" : "Could not save gpa-summary.txt.\n");
 }
-} // namespace
+} 
 
 int main() {
     std::vector<Course> courses;
