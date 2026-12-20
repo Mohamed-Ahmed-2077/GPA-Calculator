@@ -1,0 +1,40 @@
+GPA CALCULATOR  /  4.0 scale
+
+1  New semester       2  Edit course
+3  Semester summary   4  Cumulative GPA
+5  Target GPA         6  Export summary
+0  Exit
+Choose an option: 1
+Number of courses: 3
+
+Course 1
+Course name: Artificial Intelligence
+Grade points (0-4): 4
+Credit hours: 3
+
+Course 2
+Course name: Data Structures
+Grade points (0-4): 3.7
+Credit hours: 3
+
+Course 3
+Course name: Database Systems
+Grade points (0-4): 3.4
+Credit hours: 2
+
+SEMESTER SUMMARY
+---------------------------------------------------------------
+#    Course                       Grade      Credits     Points
+---------------------------------------------------------------
+1    Artificial Intelligence       4.00         3.00      12.00
+2    Data Structures               3.70         3.00      11.10
+3    Database Systems              3.40         2.00       6.80
+---------------------------------------------------------------
+Total credits: 8.00    Quality points: 29.90
+Semester GPA: 3.74 / 4.00
+
+1  New semester       2  Edit course
+3  Semester summary   4  Cumulative GPA
+5  Target GPA         6  Export summary
+0  Exit
+Choose an option: 0

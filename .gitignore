@@ -1,0 +1,19 @@
+# Local builds
+build/
+cmake-build-*/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+/gpa_calculator
+/gpa-calculator
+
+# User data and development files
+gpa-summary.txt
+__pycache__/
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="377" height="26" viewBox="0 0 377 26" role="img" aria-label="C++17, standard library only, MIT license">
+  <title>C++17 · Standard library only · MIT license</title>
+  <rect width="72" height="26" rx="5" fill="#164b86"/>
+  <rect x="79" width="182" height="26" rx="5" fill="#183448"/>
+  <rect x="268" width="109" height="26" rx="5" fill="#08685d"/>
+  <g fill="#fff" text-anchor="middle" y="17" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600">
+    <text x="36" y="18">C++17</text><text x="170" y="18">Standard library only</text><text x="322" y="18">MIT license</text>
+  </g>
+</svg>
